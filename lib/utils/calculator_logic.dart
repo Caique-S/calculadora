@@ -1,4 +1,3 @@
-// lib/utils/calculator_logic.dart
 class CalculatorLogic {
   String _currentInput = '0';
   String _operator = '';

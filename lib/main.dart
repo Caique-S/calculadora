@@ -12,7 +12,7 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Calculadora',
-     // debugShowCheckedModeBanner: false,
+      debugShowCheckedModeBanner: false,
       theme: ThemeData.dark().copyWith(
         scaffoldBackgroundColor: const Color(0xFF1C1C1E),
         primaryColor: Colors.orangeAccent,
@@ -20,7 +20,7 @@ class MyApp extends StatelessWidget {
           secondary: Colors.orangeAccent,
         )
       ),
-     // home: const CalculatorScreen();
+     home: const CalculatorScreen()
     );
   }
 }
